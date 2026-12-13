@@ -1,0 +1,19 @@
+# nonprofit-export-download-python
+
+> Typed Python nonprofit reports with CSV upload links and a generated document.
+
+## What this repository proves
+
+User outcome: A typed export workflow that gives nonprofit teams a CSV download link and a generated document.
+Use case: nonprofit-report-export
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url = "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign, pdf.generate
+Runnable entry points: see README.md
+Verification sources: `tests/test_export_decision.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
